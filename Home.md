@@ -1,5 +1,8 @@
 Welcome to the CUORE wiki!
 
+# CUORE db
+https://docs.google.com/spreadsheets/d/1rzOvffWk5NMStdjoF9bDowEh1v--PBzy68oGPqpEmSI/edit#gid=950699048
+
 # Google Console - for Google Sheets
 https://console.cloud.google.com/apis/credentials?authuser=4&hl=ja&project=cuore-274010
 
