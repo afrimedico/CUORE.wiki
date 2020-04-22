@@ -18,6 +18,9 @@ Master data.
 
 # Send SMS
 ## Memo
+
+4/22 hirano
+
 アプリからTwilioを使ってSMSを送れると思っていたが、勘違いだったようだ。
 TwilioAPIを使うとHTTPになってしまうようだ。
 受信はTwilioで問題なさそう。
