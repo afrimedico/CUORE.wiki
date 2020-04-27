@@ -1,5 +1,5 @@
 
-# Modules
+# Subsystems
 
 ## CUORE app
 Mobile app.
@@ -29,6 +29,19 @@ SMS機能を使うプラグインがまだ見当たらないので、まずは�
 問題なく動いた。
 これを自分でプラグイン化しないといけないかもしれない。
 
+# CUORE Module
 
+## Module structure
+
+Start from main.dart.
+
+screen: Screen manager.
+repository: DB manager.
+profile: Account manager.
+sl: common library.
+
+## home.dart
+
+HomeScreen: Main screen.
 
 
