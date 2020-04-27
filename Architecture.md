@@ -35,13 +35,13 @@ SMS機能を使うプラグインがまだ見当たらないので、まずは�
 
 Start from main.dart.
 
-screen: Screen manager.
-repository: DB manager.
-profile: Account manager.
-sl: common library.
+- screen: Screen manager.
+- repository: DB manager.
+- profile: Account manager.
+- sl: common library.
 
 ## home.dart
 
-HomeScreen: Main screen.
+- HomeScreen: Main screen.
 
 
