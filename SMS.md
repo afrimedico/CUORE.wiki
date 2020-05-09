@@ -30,3 +30,5 @@ If the error has occurred, retry.
 
 Example:
 @xthw8SPKv8Rf5hcIRbK1qi193dt1,NJAMULA TOBIASI,T05/04 16:26,M1000,D0,K4549980139074,U1,A0,
+Eチェック時写真ID
+V追加時写真ID
