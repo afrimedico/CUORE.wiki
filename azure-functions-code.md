@@ -1,3 +1,4 @@
+```
 #r "Newtonsoft.Json"
 
 using System.Net;
@@ -47,3 +48,4 @@ public static async Task<HttpResponseMessage> Run(HttpRequestMessage req, IAsync
     outputDocument.AddAsync(item);
     return req.CreateResponse(HttpStatusCode.OK);
 }
+```
